@@ -14,7 +14,7 @@
 <h3>2. Perbantuan SO</h3><p style="font-size:11px;color:#94a3b8;margin-top:-5px">Pilih petugas SO per tanggal.</p><div id="so-container"></div>
 <button class="btn red" onclick="resetPeriode()">Reset Data Periode</button></aside>
 <main class="main"><div class="title" id="app-title">Aplikasi Jadwal Kerja Otomatis</div><div class="subtitle">Raya Bukateja / I827 • Auto-Save • Carry-over antarbulan • Rotasi adil</div>
-<div class="notice"><b>Aturan aktif:</b> mulai tanggal 25 otomatis menampilkan bulan berikutnya. Libur ditargetkan 5x/orang dengan pola 5–6–7 hari kerja bila memungkinkan. Sebelum libur = Pagi, sesudah libur = Siang. Maksimal 3 Pagi/3 Siang berturut-turut. Shift diusahakan berisi Staf + Crew.</div>
+<div class="notice"><b>Aturan aktif:</b> mulai tanggal 21 otomatis menampilkan bulan berikutnya. Libur ditargetkan 5x/orang dengan pola 5–6–7 hari kerja bila memungkinkan. Sebelum libur = Pagi, sesudah libur = Siang. Maksimal 3 Pagi/3 Siang berturut-turut. Shift diusahakan berisi Staf + Crew.</div>
 <button class="btn" onclick="generateAndSave(true)">Buat Ulang Jadwal</button><button class="btn green" onclick="exportExcel()">Download Excel</button><button class="btn gray" onclick="loadSaved()">Muat Jadwal Tersimpan</button><span id="save-status" style="display:inline-block;margin:8px 0 0 8px;font-size:13px;font-weight:700;color:#16a34a">● Tersimpan otomatis</span>
 <div id="table-container"></div><div id="summary-container"></div></main>
 <script>
