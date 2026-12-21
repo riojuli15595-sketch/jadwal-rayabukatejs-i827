@@ -20,7 +20,7 @@
 <script>
 const karyawan=[{NIK:'0222',Nama:'Rio j',Jabatan:'Staf'},{NIK:'3095',Nama:'Julai',Jabatan:'Staf'},{NIK:'3272',Nama:'Ibnu',Jabatan:'Staf'},{NIK:'4631',Nama:'Devi Intan s',Jabatan:'Crew'},{NIK:'1052',Nama:'Alfaqih',Jabatan:'Crew'}];
 const staff_list=karyawan.filter(x=>x.Jabatan==='Staf').map(x=>x.Nama),crew_list=karyawan.filter(x=>x.Jabatan==='Crew').map(x=>x.Nama),semua_karyawan=karyawan.map(x=>x.Nama);
-const PREFIX='jadwal_raya_bukateja_v4_',CUTOFF=25;let targetYear,targetMonth,targetDays,nama_bulan,currentKey,globalJadwal=[];
+const PREFIX='jadwal_raya_bukateja_v4_',CUTOFF=20;let targetYear,targetMonth,targetDays,nama_bulan,currentKey,globalJadwal=[];
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));}
 function days(y,m){return new Date(y,m+1,0).getDate()}function label(y,m){return new Date(y,m,1).toLocaleString('id-ID',{month:'long',year:'numeric'})}function key(y,m){return PREFIX+y+'_'+String(m+1).padStart(2,'0')}
 function targetPeriod(){const d=new Date();let y=d.getFullYear(),m=d.getMonth();if(d.getDate()>=CUTOFF){m++;if(m>11){m=0;y++}}return{y,m}}
